@@ -1,0 +1,23 @@
+.header {
+    list-style: none;
+    display: flex;
+    cursor: pointer;
+    gap: 30px;
+    font-size: 28px;
+    font-weight: 400;
+    padding: 0;
+}
+
+.logo {
+    color: #0baad1;
+    padding-left: 30px;
+}
+
+.Header-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: lemonchiffon;
+    height: 60px;
+    width: auto;
+}
