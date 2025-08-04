@@ -21,3 +21,7 @@
     height: 60px;
     width: auto;
 }
+.header-active{
+    color: #740531;
+    text-decoration: underline;
+}

@@ -1,9 +1,12 @@
-import React from 'react'
+import BasicTable from '../Components/TableMaterialUi'
 
-export const login = () => {
+const login = () => {
   return (
     <div>
       <h1>login</h1>
+      <BasicTable />
     </div>
   )
 }
+
+export default login
